@@ -1,0 +1,35 @@
+[package]
+name = "sigmaos-whereis"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "whereis(1)-compatible binary/source/man page locator with PATH+fixed bin dirs, man section dirs, /usr/src expansion"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-whereis"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "whereis", "debianutils", "locate"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_whereis"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "whereis"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+tempfile = "3"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

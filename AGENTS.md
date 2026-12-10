@@ -1,0 +1,26 @@
+# AGENTS.md — SigmaOS-whereis
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- Bin dirs = fixed list + $PATH (dedup, PATH appended last).
+- Man match: stem before first '.' equals name, next char must be digit.
+- Src dirs = immediate subdirs of /usr/src, /opt/src.
+- `-B/-M/-S` start a dir list ended by `-f`.
