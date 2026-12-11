@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-whereis/target/debug/whereis: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-whereis/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-whereis/src/main.rs
