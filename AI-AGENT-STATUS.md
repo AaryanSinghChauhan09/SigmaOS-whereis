@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~734 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** whereis: binary/source/man locator, output verified vs debianutils whereis (2026-12-10)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** chore: mark tools-sigmaos.sh executable per component contract (2026-12-14)
+- **Working tree:** clean
 
 ## Connection status
 
