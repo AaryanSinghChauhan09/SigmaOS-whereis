@@ -24,3 +24,7 @@ cargo fmt --check
 - Man match: stem before first '.' equals name, next char must be digit.
 - Src dirs = immediate subdirs of /usr/src, /opt/src.
 - `-B/-M/-S` start a dir list ended by `-f`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-whereis-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
