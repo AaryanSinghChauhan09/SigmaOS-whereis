@@ -1,6 +1,6 @@
 ---
 name: sigmaos-whereis-maintenance
-description: Maintain SigmaOS-whereis (system): whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u
+description: "Maintain SigmaOS-whereis (system): whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u"
 ---
 
 # SigmaOS-whereis Maintenance & Parity Skill
