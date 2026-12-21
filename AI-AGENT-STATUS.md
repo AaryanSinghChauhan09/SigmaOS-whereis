@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~734 LOC + 1 shell script(s), ~6 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** whereis, sigmaos-whereis
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `stable`
+- **Next milestone:** -u unusual-entry semantics refinement; info-page (.info) matching; hardlinks dedup
+- **Test evidence:** cargo test: 8 unit tests green; behavior verified vs debianutils whereis; clippy -D warnings clean; fmt clean
+- Declared next milestone: -u unusual-entry semantics refinement; info-page (.info) matching; hardlinks dedup
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
