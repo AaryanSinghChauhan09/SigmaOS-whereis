@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  whereis  sigmaos-whereis
+- Provides:  `whereis`, `sigmaos-whereis`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
