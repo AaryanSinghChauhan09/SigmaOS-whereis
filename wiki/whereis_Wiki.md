@@ -6,7 +6,7 @@ whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-sectio
 
 SigmaOS-whereis is a SigmaOS component. **Kind:** library · **Category:** system
 
-**Provides:** `whereis` `sigmaos-whereis`
+**Provides:** `whereis`, `sigmaos-whereis`
 
 **Depends on:** (none)
 
