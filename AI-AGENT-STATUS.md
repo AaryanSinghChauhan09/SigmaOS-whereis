@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-whereis
 - **Description:** whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u
 - **Implementation:** Rust — 2 source file(s), ~734 LOC + 1 shell script(s), ~6 LOC
-- **Language:** rust · **Maturity:** stable
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** -u unusual-entry semantics refinement; info-page (.info) matching; hardlinks dedup
 - **Test evidence:** cargo test: 8 unit tests green; behavior verified vs debianutils whereis; clippy -D warnings clean; fmt clean
 - Declared next milestone: -u unusual-entry semantics refinement; info-page (.info) matching; hardlinks dedup

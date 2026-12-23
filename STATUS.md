@@ -34,7 +34,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** -u unusual-entry semantics refinement; info-page (.info) matching; hardlinks dedup
 - **Test evidence:** cargo test: 8 unit tests green; behavior verified vs debianutils whereis; clippy -D warnings clean; fmt clean
 - Declared next milestone: -u unusual-entry semantics refinement; info-page (.info) matching; hardlinks dedup
