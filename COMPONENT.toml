@@ -4,6 +4,7 @@ kind = "library"
 version = "0.1.0"
 format = "rust"
 id = "whereis"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u"
 
